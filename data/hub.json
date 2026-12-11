@@ -434,6 +434,12 @@
         "desc":"mdファイルをpdfに変換する",
         "url":"https://somekata.github.io/links/tools/md_pdf_converter/index.html",
         "tags":["tool", "pdf", "converter", "便利"]
+      },
+      {
+        "title":"MDRPの解析ツール",
+        "desc":"多剤耐性緑膿菌の比較",
+        "url":"https://mdrp.shirosomekata.workers.dev/",
+        "tags":["tool", "MDRP", "DTR", "MDR", "多剤耐性緑膿菌"]
       }
     ]
   },
